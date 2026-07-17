@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{
+            background-color:black;
+        }
+        .heading{
+            border-bottom: 2px solid whitesmoke;
+            border-radius: 50px;
+            font-family:sans-serif;
+            color:lightcyan;
+            display: flex;
+            justify-content: center;
+            font-size: 50px;
+        }
+    
+        .box-row{
+        display: flex;
+        justify-content: space-evenly;
+    }
+    
+        .jbox{
+        display: flex;
+        justify-content: center;
+        background-size:cover;
+        height: 250px;
+        border-radius:4px;
+        margin-top: 10px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    
+    .box1{
+        background-image: url(img/nothing.jfif);
+    }
+    .box2{
+        background-image: url(img/samsung.jfif);
+    }
+    .box3{
+        background-image: url(img/iphone.jfif);
+    }
+    .box4{
+        background-image: url(img/mi.jfif);
+    }
+    .box5{
+        background-image: url(img/motorola.jfif);
+    }
+    .box6{
+        background-image: url(img/vivo.jfif);
+    }
+    .box7{
+        background-image: url(img/oppo.jfif);
+    }
+    .box8{
+        background-image: url(img/oneplus.jfif);
+    }
+    
+    #sh{
+        color: black;
+        background-color:transparent;
+        font-family:serif;
+        font-style: italic;
+        display: flex;
+        justify-content:center;
+        font-size: 30px;
+    }
+    
+    .box{
+        border: 2px solid lightcoral;
+        text-align: center;
+        border-radius: 4px;
+        background-color: white;
+        height: 350px;
+        width: 300px;
+    }
+    .box:hover{
+        border-color: rgba(245, 245, 245, 0.794);
+    }
+    .box:active{
+        border-color:red;
+    }
+    </style>
+    <body>
+        <div><h1 class="heading">Mobiles</h1></div>
+            <div class="box-row">
+            <div class="box"> 
+                <h2 id="sh">Nothing</h2> 
+                <div class="box1 jbox"></div>    
+            </div>
+            <div class= "box"><h2>
+                <h2 id="sh">Samsung</h2>
+                <div class="box2 jbox"></div>
+            </div></div><br><br>
+            <div class="box-row">
+            <div class="box"> 
+                <h2 id="sh">Iphone</h2>
+                <div class="box3 jbox"></div>
+            </div>
+            <div class="box" >
+                <h2 id="sh">MI</h2>
+                <div class="box4 jbox"></div>
+            </div></div><br><br>
+            <div class="box-row">
+                <div class="box"> 
+                    <h2 id="sh">Motorola</h2> 
+                    <div class="box5 jbox"></div>    
+                </div>
+                <div class= "box"><h2>
+                    <h2 id="sh">Vivo</h2>
+                    <div class="box6 jbox"></div>
+            </div></div><br><br>
+            <div class="box-row">
+                <div class="box"> 
+                    <h2 id="sh">Oppo</h2> 
+                    <div class="box7 jbox"></div>    
+                </div>
+                <div class= "box"><h2>
+                    <h2 id="sh">Oneplus</h2>
+                    <div class="box8 jbox"></div>
+            </div></div><br><br>
+        </div>
+</body>
+</html>

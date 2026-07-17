@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        background-color:black;
+    }
+    .heading{
+        border-bottom: 2px solid whitesmoke;
+        border-radius: 50px;
+        color:lightcoral;
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        font-size: 50px;
+    }
+
+    .box-row{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+    .jbox{
+    display: flex;
+    justify-content: center;
+    background-size:cover;
+    height: 250px;
+    border-radius:4px;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.box1{
+    background-image: url(img/kitchen.jfif);
+}
+.box2{
+    background-image: url(img/personal.jfif);
+}
+.box3{
+    background-image: url(img/cleaning.jfif);
+}
+.box4{
+    background-image: url(img/heater\ and\ cooler.jfif);
+}
+
+#sh{
+    color:black;
+    background-color:transparent;
+    font-family:serif;
+    font-style: italic;
+    display: flex;
+    justify-content:center;
+    font-size: 30px;
+}
+
+.box{
+    border: 2px solid lightcoral;
+    text-align: center;
+    border-radius: 4px;
+    background-color:white;
+    height: 350px;
+    width: 300px;
+}
+.box:hover{
+    border-color: rgba(245, 245, 245, 0.794);
+}
+.box:active{
+    border-color: red;
+}
+</style>
+<body>
+    <div><h1 class="heading">Appliances</h1></div>
+        <div class="box-row">
+        <div class="box"> 
+            <h2 id="sh">Kitchen</h2> 
+            <div class="box1 jbox"></div>    
+        </div>
+        <div class= "box"><h2>
+            <h2 id="sh">Personal use</h2>
+            <div class="box2 jbox"></div>
+        </div></div><br><br>
+        <div class="box-row">
+        <div class="box"> 
+            <h2 id="sh">Cleaning</h2>
+            <div class="box3 jbox"></div>
+        </div>
+        <div class="box" >
+            <h2 id="sh">Heating & Cooling</h2>
+            <div class="box4 jbox"></div>
+        </div></div><br><br>
+    </div>
+</body>
+</html>

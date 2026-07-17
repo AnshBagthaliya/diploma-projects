@@ -1,0 +1,246 @@
+
+*{
+    scroll-behavior: smooth;
+}
+.main{
+    background-color:black;
+    background-size: cover;  
+}
+
+.company{
+    height: 130px;
+    display: flex;
+}
+
+.clogo{
+    height: 130px;
+}
+.name1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow';
+    color:whitesmoke;
+    font-style: normal;
+    font-size: 80px;
+}
+.name2{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow';
+    color:red;
+    font-style: normal;
+    font-size: 80px;
+}
+
+.herosec{
+    background-image: url(img/background.jpg);
+    background-size:cover;
+    height:600px ;
+    border-radius: 4px;
+    opacity: 77%;
+}
+
+.para{
+    color:black;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 35px;
+}
+
+#nav1{
+    display: flex;
+    align-items: center;
+    justify-content:start;
+    height: 50px;
+    border-radius: 6px;
+}
+
+#like{
+    color:lightcoral;
+    margin-left: 600px;
+    font-size:20px ;
+}
+#like:hover{
+    color: whitesmoke;
+}
+#like:active{
+    color: transparent;
+}
+
+#cart{
+    color:lightcoral;
+    margin-left: 10px;
+    font-size:20px ;
+}
+#cart:hover{
+    color: whitesmoke;
+}
+#cart:active{
+    color: transparent;
+}
+
+#user{
+    color:lightcoral;
+    margin-left: 10px;
+    font-size:20px ;
+}
+#user:hover{
+    color: whitesmoke;
+}
+#user:active{
+    color: transparent;
+}
+
+.input{
+    background-color:whitesmoke;
+    border: 1px solid black;
+    height: 30px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    width: 500px;
+    margin-left: 3px;
+}
+
+.search{
+    margin-left: 10px;
+    padding-right: 10px;
+    color:lightcoral;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+}
+.search:hover{
+    color: whitesmoke;
+}
+.search:active{
+    color: transparent;
+}
+
+.nav2{
+    display:flex;
+    justify-content:space-evenly;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: lightcoral;
+    border-radius: 6px;
+}
+
+#c:hover{
+    color:whitesmoke;
+}
+#c:active{
+    color: black;
+}
+
+.box{
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 4px;
+    background-color: white;
+    height: 350px;
+    width: 300px;
+}
+.box:hover{
+    border-color: rgba(245, 245, 245, 0.794);
+}
+.box:active{
+    border-color: darkslategrey;
+}
+
+.jbox{
+    display: flex;
+    justify-content: center;
+    background-size:cover;
+    height: 250px;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    opacity: 70%;
+}
+
+.box1{
+    background-image: url(img/NewArrivals.jpg);
+}
+.box2{
+    background-image: url(img/Offer.jpg);
+}
+.box3{
+    background-image: url(img/trends.jpg);
+}
+.box4{
+    background-image: url(img/brand.jpg);
+}
+
+#sh{
+    color:black;
+    font-family:serif;
+    font-style: italic;
+    display: flex;
+    justify-content:center;
+    font-size: 30px;
+}
+
+.footer1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: lightcoral;
+    height: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.footer1:active{
+    color: transparent;
+    cursor: pointer;
+    transition: all 0.5s ease 0s;
+}
+
+.footer2{
+    display: flex;
+    justify-content:space-evenly;
+    color: whitesmoke;
+    height: 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+#d{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#di:hover{
+    color: #99C3ff;
+    text-decoration: underline;
+}
+#di:active{
+    color: transparent;
+}
+
+.box-row{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.footer3{
+    display: flex;
+    justify-content: center;
+    height: 60px;
+    color: lightcoral;
+}
+
+#star{
+    margin-left: 10px;
+    margin-top: 15px;
+    color:lightcoral;
+}
+
+.star:hover{
+    color: whitesmoke;
+}
+
+.btn{
+    font-size: 18px;
+    border: none;
+    color: azure;
+    background-color: transparent;
+}
